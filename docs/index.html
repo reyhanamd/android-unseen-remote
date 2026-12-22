@@ -496,7 +496,14 @@ footer .edu{font-weight:650;color:#bfe8d8;letter-spacing:.02em}
     return Array.from(checksEl.querySelectorAll('.chk.on')).map(n => n.dataset.c);
   }
   function updateScore(){
-    scoreEl.innerHTML = '检测面 <b>' + selected().length + '</b> / 5';
+    scoreEl.textContent = '';
+    const prefix = document.createTextNode('检测面 ');
+    const b = document.createElement('b');
+    b.textContent = selected().length;
+    const suffix = document.createTextNode(' / 5');
+    scoreEl.appendChild(prefix);
+    scoreEl.appendChild(b);
+    scoreEl.appendChild(suffix);
   }
   checksEl.addEventListener('click', e => {
     const c = e.target.closest('.chk');
