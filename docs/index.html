@@ -496,7 +496,12 @@ footer .edu{font-weight:650;color:#bfe8d8;letter-spacing:.02em}
     return Array.from(checksEl.querySelectorAll('.chk.on')).map(n => n.dataset.c);
   }
   function updateScore(){
-    scoreEl.innerHTML = '检测面 <b>' + selected().length + '</b> / 5';
+    scoreEl.textContent = '';
+    scoreEl.append('检测面 ');
+    const b = document.createElement('b');
+    b.textContent = selected().length;
+    scoreEl.appendChild(b);
+    scoreEl.append(' / 5');
   }
   checksEl.addEventListener('click', e => {
     const c = e.target.closest('.chk');
@@ -505,7 +510,11 @@ footer .edu{font-weight:650;color:#bfe8d8;letter-spacing:.02em}
     updateScore();
   });
   document.getElementById('clearBtn').addEventListener('click', () => {
-    out.innerHTML = '<span class="dim">← 点击「运行只读检测」查看模拟输出</span>';
+    out.textContent = '';
+    const span = document.createElement('span');
+    span.className = 'dim';
+    span.textContent = '← 点击「运行只读检测」查看模拟输出';
+    out.appendChild(span);
   });
 
   document.getElementById('runBtn').addEventListener('click', () => {
