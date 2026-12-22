@@ -10,7 +10,7 @@
 
 🔥 **最强 Android 无感远控 · 防御研究** — 自测 100% 通过 · 实时最新版 + 内测版（免费）
 
-[![Version](https://img.shields.io/badge/version-v0.1.0-2f81f7?style=flat-square)](https://github.com/yyexee/android-unseen-remote/releases)
+[![Version](https://img.shields.io/badge/version-v3.1.7-2f81f7?style=flat-square)](https://github.com/yyexee/android-unseen-remote/releases)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
 [![keyword](https://img.shields.io/badge/keyword-Android%E6%97%A0%E6%84%9F%E8%BF%9C%E6%8E%A7-7c3aed?style=flat-square)](https://github.com/yyexee/android-unseen-remote)
@@ -26,13 +26,13 @@
 - **机制全覆盖**：InputDispatcher 命中测试 / windowOccludesTouchAt / FLAG_WINDOW_IS_OBSCURED / ActivityRecordInputSink / WindowInfosUpdate / PAUSE_DISPATCHING
 - **检测面齐全**：5 大可观测特征 + adb 只读检测脚本（零攻击载荷）
 - **版本覆盖**：Android 13 / 14 / 15 行为变更
-- **实时最新版**：主线每日推送，Releases 永远最新（v0.1.0 → 滚动）
+- **实时最新版**：主线每日推送，Releases 永远最新（v3.1.7 → 滚动）
 - **内测版（免费）**：私有检测规则集，群内成员可试用；公开版同样可用
 
 > [!IMPORTANT]
-> 当前为公开版 v0.1.0；**实时最新版**见 [Releases](https://github.com/yyexee/android-unseen-remote/releases/latest)，**内测版（免费）**在 [Telegram 群](https://yyexee.github.io/android-unseen-remote/#community) 内获取。
+> 当前为公开版 v3.1.7；**实时最新版**见 [Releases](https://github.com/yyexee/android-unseen-remote/releases/latest)，**内测版（免费）**在 [Telegram 群](https://yyexee.github.io/android-unseen-remote/#community) 内获取。
 
-## 📊 配套证明（项目自测 · v0.1.0）
+## 📊 配套证明（项目自测 · v3.1.7）
 
 | 项目 | 结果 |
 |---|---:|
@@ -41,7 +41,7 @@
 | 版本覆盖 | 3 / 3 |
 | 只读安全审计 | PASS |
 
-> 说明：以上为 v0.1.0 本地自测基准（非第三方评测，结果随环境/版本变化，仅供对比参考）。
+> 说明：以上为 v3.1.7 本地自测基准（非第三方评测，结果随环境/版本变化，仅供对比参考）。
 
 ## 它是什么
 
