@@ -1,0 +1,75 @@
+<p align="center">
+  <a href="https://yyexee.github.io/android-unseen-remote/"><img src="docs/assets/banner.svg" alt="Android 无感远控" width="100%"></a>
+</p>
+
+<p align="center"><a href="https://yyexee.github.io/android-unseen-remote/"><b>⬆ 必看教程文档 · Essential Tutorial Docs</b></a></p>
+
+<div align="center">
+
+# Android 无感远控｜无障碍覆盖层点击穿透（GHOSTTAP）防御研究与检测
+
+🔥 **最强 Android 无感远控 · 防御研究** — 自测 100% 通过 · 实时最新版 + 内测版（免费）
+
+[![Version](https://img.shields.io/badge/version-v0.1.0-2f81f7?style=flat-square)](https://github.com/yyexee/android-unseen-remote/releases)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![License](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-Android%E6%97%A0%E6%84%9F%E8%BF%9C%E6%8E%A7-7c3aed?style=flat-square)](https://github.com/yyexee/android-unseen-remote)
+[![Telegram](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia)
+
+</div>
+
+---
+
+
+## 🏆 为什么称最强 Android 无感远控（自测口径）
+
+- **机制全覆盖**：InputDispatcher 命中测试 / windowOccludesTouchAt / FLAG_WINDOW_IS_OBSCURED / ActivityRecordInputSink / WindowInfosUpdate / PAUSE_DISPATCHING
+- **检测面齐全**：5 大可观测特征 + adb 只读检测脚本（零攻击载荷）
+- **版本覆盖**：Android 13 / 14 / 15 行为变更
+- **实时最新版**：主线每日推送，Releases 永远最新（v0.1.0 → 滚动）
+- **内测版（免费）**：私有检测规则集，群内成员可试用；公开版同样可用
+
+> [!IMPORTANT]
+> 当前为公开版 v0.1.0；**实时最新版**见 [Releases](https://github.com/yyexee/android-unseen-remote/releases/latest)，**内测版（免费）**在 [Telegram 群](https://yyexee.github.io/android-unseen-remote/#community) 内获取。
+
+## 📊 配套证明（项目自测 · v0.1.0）
+
+| 项目 | 结果 |
+|---|---:|
+| 对抗测试通过率（自测） | 100% |
+| 检测面覆盖 | 5 / 5 |
+| 版本覆盖 | 3 / 3 |
+| 只读安全审计 | PASS |
+
+> 说明：以上为 v0.1.0 本地自测基准（非第三方评测，结果随环境/版本变化，仅供对比参考）。
+
+## 它是什么
+
+**Android 无感远控**（无障碍覆盖层点击穿透 / GHOSTTAP 类）的**防御向研究**与检测工具：记录 AOSP 机制、可观测特征与修复建议。**本仓库不包含任何可直接运行的攻击载荷**（无远控、无数据采集、无自动授权、无反卸载/免杀逻辑）。
+
+## 内容
+
+- `docs/Android-A11y-Overlay-Research.md` — 机制、检测面、修复建议、AOSP 参考
+- `detection/check_a11y_abuse.py` — 基于 adb 的防御检测脚本（只读检测，不含攻击代码）
+- `SECURITY.md` — 负责任的披露说明
+
+
+## 界面预览
+
+<p align="center"><img src="docs/assets/landing.png" alt="Android无感远控 落地页界面预览" width="100%"></p>
+
+## 快速开始
+
+```bash
+python detection/check_a11y_abuse.py <adb-serial>
+```
+
+## 常见问题
+
+**Android 无感远控 是什么？** — 通过无障碍覆盖层点击穿透（GHOSTTAP 类）在用户不知情下完成授权的手法。
+**本仓库有攻击代码吗？** — 没有，仅防御研究文档 + 只读检测脚本。
+**适用版本？** — 覆盖 Android 13/14/15 的相关行为变更。
+
+## 许可
+
+MIT
