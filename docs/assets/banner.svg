@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0b1020"/><stop offset="55%" stop-color="#111c3a"/><stop offset="100%" stop-color="#1a2b5e"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#2f81f7"/><stop offset="50%" stop-color="#7c5cff"/><stop offset="100%" stop-color="#a78bfa"/></linearGradient>
+<style>.t{font-family:'Segoe UI','PingFang SC',sans-serif;font-size:60px;font-weight:800;fill:#fff}.s{font-family:'Segoe UI','PingFang SC',sans-serif;font-size:22px;fill:#b9c7e6}.m{font-family:'Segoe UI','PingFang SC',sans-serif;font-size:17px;fill:#7f93b8}</style></defs>
+<rect width="1280" height="320" fill="url(#bg)"/><text x="64" y="160" class="t">Android 无感远控</text><text x="64" y="212" class="s">无障碍覆盖层点击穿透 · 防御研究与检测</text><text x="64" y="262" class="m">v0.1.0 · MIT · open-source</text><rect y="314" width="1280" height="6" fill="url(#accent)"/></svg>
